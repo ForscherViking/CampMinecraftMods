@@ -3,6 +3,7 @@ package net.forscherfreunde.mod.registry.item;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.forscherfreunde.mod.TestMod;
 import net.forscherfreunde.mod.registry.block.ModBlocks;
+import net.forscherfreunde.mod.registry.trank.ModTraenke;
 import net.minecraft.item.*;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
@@ -24,7 +25,10 @@ public class ModItemGroups {
                         for (int i=0; i<ModBlocks.blockList.size(); i++) {
                             entries.add(ModBlocks.blockList.get(i));
                         }
-                        // --- hinzufügen von Waffen und Werkzeugen ---
+                        // --- hinzufügen von eigenen Tränken ---
+                        for (ItemStack trank : ModTraenke.alleTrankStacks()) {
+                            entries.add(trank);
+                        }
 
                     }).build());
 

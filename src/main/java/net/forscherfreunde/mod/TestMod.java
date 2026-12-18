@@ -4,6 +4,7 @@ import net.fabricmc.api.ModInitializer;
 import net.forscherfreunde.mod.ausruestung.ModRuestungsMaterial;
 import net.forscherfreunde.mod.registry.Mod;
 import net.forscherfreunde.mod.registry.block.ModBlocks;
+import net.forscherfreunde.mod.registry.effekt.ModEffekte;
 import net.forscherfreunde.mod.registry.item.ModItemGroups;
 import net.forscherfreunde.mod.registry.item.ModItems;
 import net.minecraft.item.ArmorItem;
@@ -50,6 +51,16 @@ public class TestMod implements ModInitializer {
 
 		//Test Custom Essen
 		Mod.FoodItemHinzufuegen("tomato", 3, 0.25f);
+		Mod.EssenMitEffektHinzufuegen("golden_tomato", 6, 1.2f, "schnelligkeit", 30);
+
+		//Test Eigene Effekte - aus mehreren Effekten einen neuen bauen.
+		//Noch einfacher: eine JSON-Datei in src/main/resources/effekte/ anlegen (siehe superheld.json)
+		Mod.KombiEffektHinzufuegen("unterwasserheld", "unterwasseratmung", "nachtsicht", "delfin");
+
+		//Test Tränke - Seltsamer Trank + Zutat im Braustand
+		Mod.TrankHinzufuegen("sprung_trank", "sprungkraft", 60, "ruby");
+		Mod.TrankHinzufuegen("superheld_trank", "superheld", 120, "golden_tomato");
+		Mod.TrankHinzufuegen("unterwasserheld_trank", "unterwasserheld", 180, "ruby_glass");
 
 		//Test Custom Rüstung
 		Mod.RuestungHinzufuegen("ruby_helmet", ModRuestungsMaterial.RUBY, ArmorItem.Type.HELMET);
@@ -64,5 +75,6 @@ public class TestMod implements ModInitializer {
 		ModItemGroups.registerItemGroups();
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
+		ModEffekte.ladeEffektDateien();
 	}
 }
