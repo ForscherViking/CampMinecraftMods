@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "forscherfreundemod:ruby_block"
+    }
+  },
+  "result": {
+    "item": "forscherfreundemod:ruby_slab",
+    "count": 6
+  }
+}

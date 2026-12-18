@@ -17,9 +17,19 @@ public class ModModelsProvider extends FabricModelProvider {
     @Override
     public void generateBlockStateModels(BlockStateModelGenerator blockStateModelGenerator) {
         //Blockstates und Models
-        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GetBlock("ruby_block"));
+        //Der Rubinblock ist hier ein "Texturen-Pool": Treppe, Stufe, Zaun und Zauntor nutzen sein Bild mit.
+        //Für einen neuen Basis-Block: die vier Zeilen kopieren, "rubyPool" umbenennen und die Namen anpassen.
+        BlockStateModelGenerator.BlockTexturePool rubyPool = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.GetBlock("ruby_block"));
+        rubyPool.stairs(ModBlocks.GetBlock("ruby_stairs"));
+        rubyPool.slab(ModBlocks.GetBlock("ruby_slab"));
+        rubyPool.fence(ModBlocks.GetBlock("ruby_fence"));
+        rubyPool.fenceGate(ModBlocks.GetBlock("ruby_fence_gate"));
+
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GetBlock("ruby_ore"));
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GetBlock("ruby_glass"));
+
+        //Türen - brauchen die Bilder ruby_door_top.png, ruby_door_bottom.png (block) und ruby_door.png (item)
+        blockStateModelGenerator.registerDoor(ModBlocks.GetBlock("ruby_door"));
 
     }
 

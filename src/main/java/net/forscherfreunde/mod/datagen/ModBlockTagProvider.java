@@ -25,6 +25,11 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(ModBlocks.GetBlock("ruby_ore"))
                 .add(ModBlocks.GetBlock("ruby_block"))
                 .add(ModBlocks.GetBlock("ruby_glass"))
+                .add(ModBlocks.GetBlock("ruby_stairs"))
+                .add(ModBlocks.GetBlock("ruby_slab"))
+                .add(ModBlocks.GetBlock("ruby_fence"))
+                .add(ModBlocks.GetBlock("ruby_fence_gate"))
+                .add(ModBlocks.GetBlock("ruby_door"))
         ;
 
         //Für Blöcke die von Äxten abbaubar sind
@@ -52,6 +57,11 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         getOrCreateTagBuilder(BlockTags.NEEDS_IRON_TOOL)
                 .add(ModBlocks.GetBlock("ruby_block"))
                 .add(ModBlocks.GetBlock("ruby_ore"))
+                .add(ModBlocks.GetBlock("ruby_stairs"))
+                .add(ModBlocks.GetBlock("ruby_slab"))
+                .add(ModBlocks.GetBlock("ruby_fence"))
+                .add(ModBlocks.GetBlock("ruby_fence_gate"))
+                .add(ModBlocks.GetBlock("ruby_door"))
         ;
 
         //Für Diamantwerkzeuge und höher
@@ -60,6 +70,21 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
         //Für Netherritewerkzeuge und höher
         getOrCreateTagBuilder(TagKey.of(RegistryKeys.BLOCK, new Identifier("fabric", "needs_tool_level_4")))
+        ;
+
+        //Zäune - nur dann verbinden sich Zäune miteinander
+        getOrCreateTagBuilder(BlockTags.FENCES)
+                .add(ModBlocks.GetBlock("ruby_fence"))
+        ;
+
+        //Zauntore - damit sich Zäune mit dem Tor verbinden
+        getOrCreateTagBuilder(BlockTags.FENCE_GATES)
+                .add(ModBlocks.GetBlock("ruby_fence_gate"))
+        ;
+
+        //Türen
+        getOrCreateTagBuilder(BlockTags.DOORS)
+                .add(ModBlocks.GetBlock("ruby_door"))
         ;
 
         //Für Customwerkzeuge ab level 5

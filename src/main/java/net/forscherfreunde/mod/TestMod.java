@@ -38,6 +38,13 @@ public class TestMod implements ModInitializer {
 		Mod.ErzBlockHinzufuegen("ruby_ore", 2.0f, 6);
 		Mod.TransparentenBlockHinzufuegen("ruby_glass", 1.0f, 10);
 
+		//TestBau-Blöcke - der zweite Name ist der Basis-Block, von dem Aussehen und Härte übernommen werden
+		Mod.TreppeHinzufuegen("ruby_stairs", "ruby_block");
+		Mod.StufeHinzufuegen("ruby_slab", "ruby_block");
+		Mod.ZaunHinzufuegen("ruby_fence", "ruby_block");
+		Mod.ZauntorHinzufuegen("ruby_fence_gate", "ruby_block");
+		Mod.TuerHinzufuegen("ruby_door", 3.0f, 0);
+
 
 
 		//TestWerkzeuge und Waffen
