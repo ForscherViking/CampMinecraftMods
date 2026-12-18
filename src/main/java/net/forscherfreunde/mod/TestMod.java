@@ -48,6 +48,10 @@ public class TestMod implements ModInitializer {
 		Mod.SpitzhackeHinzufuegen("ruby_pickaxe", new RubinMaterial(), 7, 1.2f);
 
 
+		//Test Custom Schild - Textur liegt in textures/schild/ruby_shield.png
+		Mod.SchildHinzufuegen("ruby_shield", new RubinMaterial());
+
+
 		//Test Custom Essen
 		Mod.FoodItemHinzufuegen("tomato", 3, 0.25f);
 

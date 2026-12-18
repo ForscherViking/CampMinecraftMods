@@ -16,11 +16,16 @@ import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ToolItem;
 import net.minecraft.util.math.intprovider.UniformIntProvider;
 
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 
 import static net.forscherfreunde.mod.registry.block.ModBlocks.AllTransparentBlocks;
 
 public class Mod {
+
+    // Liste aller eigenen Schilde (Name -> Item), damit Modell und Textur automatisch geladen werden
+    private static final Map<String, Item> AllSchilde = new LinkedHashMap<>();
 
     //Item und Food Test
     public static void ItemHinzufuegen(String name) {
@@ -88,6 +93,23 @@ public class Mod {
         ModItems.registerItem(name, armorItem);
     }
 
+    //Schild Test
+    // Haltbarkeit = wie viele Treffer der Schild aushält (normaler Minecraft-Schild: 336)
+    // Textur: assets/forscherfreundemod/textures/schild/<name>.png  (Vorlage: vorlage_schild.png kopieren)
+    public static void SchildHinzufuegen(String name, int Haltbarkeit) {
+        CustomSchild schild = new CustomSchild(new FabricItemSettings().maxDamage(Haltbarkeit));
+        ModItems.registerItem(name, schild);
+        AllSchilde.put(name, schild);
+    }
+
+    // Wie oben, aber Haltbarkeit und Reparatur-Zutaten kommen aus einem Material (z.B. new RubinMaterial())
+    public static void SchildHinzufuegen(String name, AusruestungsMaterial material) {
+        CustomSchild schild = new CustomSchild(new FabricItemSettings().maxDamage(material.gebeHaltbarkeit()),
+                material.gebeReparaturZutat());
+        ModItems.registerItem(name, schild);
+        AllSchilde.put(name, schild);
+    }
+
 //    Monster und Tiere Test
 
 
@@ -96,4 +118,5 @@ public class Mod {
         return ModItems.GetItem(name);
     }
     public static List<Block> GetAllTransparentBlocks() {return AllTransparentBlocks;}
+    public static Map<String, Item> GetAllSchilde() {return AllSchilde;}
 }
