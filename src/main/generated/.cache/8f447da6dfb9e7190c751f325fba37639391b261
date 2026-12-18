@@ -1,5 +1,14 @@
-// 1.20.2	2023-11-12T06:09:45.8201541	ForscherFreundeMod/Tags for minecraft:block
-8a23702b05296c8af5014d6aa6e9265ded85c7d9 data\fabric\tags\blocks\needs_tool_level_4.json
-9e978b0e1fa68c8c90083e24cc3567bd99c24b45 data\minecraft\tags\blocks\needs_iron_tool.json
-36f8c09ea56ef6f5b975163c314c56a6259f1866 data\minecraft\tags\blocks\needs_stone_tool.json
-c5f07e7e18a2e011e31a8f0df2a2fa54a1cbbca9 data\minecraft\tags\blocks\mineable\pickaxe.json
+// 1.20.2	2026-12-18T10:05:13.270130362	ForscherFreundeMod/Tags for minecraft:block
+8a23702b05296c8af5014d6aa6e9265ded85c7d9 data/minecraft/tags/blocks/mineable/axe.json
+8a23702b05296c8af5014d6aa6e9265ded85c7d9 data/minecraft/tags/blocks/mineable/hoe.json
+8a23702b05296c8af5014d6aa6e9265ded85c7d9 data/minecraft/tags/blocks/sword_efficient.json
+58fd50eae09951de6f1b39a2493397cc9d70e82e data/minecraft/tags/blocks/needs_iron_tool.json
+15aa24df611a4bd7cde93fdbf8ae1ce62ec66585 data/minecraft/tags/blocks/mineable/pickaxe.json
+8a23702b05296c8af5014d6aa6e9265ded85c7d9 data/fabric/tags/blocks/needs_tool_level_5.json
+8a23702b05296c8af5014d6aa6e9265ded85c7d9 data/minecraft/tags/blocks/needs_diamond_tool.json
+36f8c09ea56ef6f5b975163c314c56a6259f1866 data/minecraft/tags/blocks/needs_stone_tool.json
+609227b5174d641f0fda6fb8b48eb75120b20e7f data/minecraft/tags/blocks/fence_gates.json
+3701887626a83689268b2d8dc2591fa45aab9ba6 data/minecraft/tags/blocks/doors.json
+d252c00b234394d50b00f8d0a235b9e7f39aa208 data/minecraft/tags/blocks/fences.json
+8a23702b05296c8af5014d6aa6e9265ded85c7d9 data/minecraft/tags/blocks/mineable/shovel.json
+8a23702b05296c8af5014d6aa6e9265ded85c7d9 data/fabric/tags/blocks/needs_tool_level_4.json

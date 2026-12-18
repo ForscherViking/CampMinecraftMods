@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_right",
+  "textures": {
+    "bottom": "forscherfreundemod:block/ruby_door_bottom",
+    "top": "forscherfreundemod:block/ruby_door_top"
+  }
+}

@@ -2,6 +2,11 @@
   "replace": false,
   "values": [
     "forscherfreundemod:ruby_block",
-    "forscherfreundemod:ruby_ore"
+    "forscherfreundemod:ruby_ore",
+    "forscherfreundemod:ruby_stairs",
+    "forscherfreundemod:ruby_slab",
+    "forscherfreundemod:ruby_fence",
+    "forscherfreundemod:ruby_fence_gate",
+    "forscherfreundemod:ruby_door"
   ]
 }

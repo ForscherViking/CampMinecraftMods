@@ -1,4 +1,9 @@
-// 1.20.2	2023-11-12T06:09:45.8176391	ForscherFreundeMod/Block Loot Tables
-cb94d375a9ac9916329d2e1ec0b635823f43a33a data\forscherfreundemod\loot_tables\blocks\ruby_glass.json
-b7592720635468436b3953fcac0d2c8b2eb59c41 data\forscherfreundemod\loot_tables\blocks\ruby_ore.json
-2a8f43835d1530d795f4cd22fc8d58a36a039350 data\forscherfreundemod\loot_tables\blocks\ruby_block.json
+// 1.20.2	2026-12-18T10:05:13.269558886	ForscherFreundeMod/Block Loot Tables
+2a8f43835d1530d795f4cd22fc8d58a36a039350 data/forscherfreundemod/loot_tables/blocks/ruby_block.json
+cb94d375a9ac9916329d2e1ec0b635823f43a33a data/forscherfreundemod/loot_tables/blocks/ruby_glass.json
+6d6bdfc76ec8831c23b5739d59b7d3d25007c860 data/forscherfreundemod/loot_tables/blocks/ruby_door.json
+b7592720635468436b3953fcac0d2c8b2eb59c41 data/forscherfreundemod/loot_tables/blocks/ruby_ore.json
+abd76565caecc35b69789924e39b647190f3bcd6 data/forscherfreundemod/loot_tables/blocks/ruby_fence_gate.json
+e1fd6df7fa99dc321ed2886941de127a1634651e data/forscherfreundemod/loot_tables/blocks/ruby_fence.json
+41a5b6c0522ebc4d3835f16a9cafcae1c7939c63 data/forscherfreundemod/loot_tables/blocks/ruby_stairs.json
+4a276bdcf38fde2e8b1594d2b0bb3cdf956bc5d6 data/forscherfreundemod/loot_tables/blocks/ruby_slab.json
