@@ -27,6 +27,13 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
     public void generate() {
         addDrop(ModBlocks.GetBlock("ruby_block"));
         addDrop(ModBlocks.GetBlock("ruby_glass"));
+        addDrop(ModBlocks.GetBlock("ruby_stairs"));
+        addDrop(ModBlocks.GetBlock("ruby_fence"));
+        addDrop(ModBlocks.GetBlock("ruby_fence_gate"));
+
+        //Stufen und Türen brauchen eine eigene Regel (doppelte Stufe gibt 2 zurück, Tür nur 1 statt 2)
+        addDrop(ModBlocks.GetBlock("ruby_slab"), slabDrops(ModBlocks.GetBlock("ruby_slab")));
+        addDrop(ModBlocks.GetBlock("ruby_door"), doorDrops(ModBlocks.GetBlock("ruby_door")));
 
         addDrop(ModBlocks.GetBlock("ruby_ore"), copperLikeOreDrops(ModBlocks.GetBlock("ruby_ore"), ModItems.GetItem("ruby")));
 

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "forscherfreundemod:block/ruby_block",
+    "side": "forscherfreundemod:block/ruby_block",
+    "top": "forscherfreundemod:block/ruby_block"
+  }
+}

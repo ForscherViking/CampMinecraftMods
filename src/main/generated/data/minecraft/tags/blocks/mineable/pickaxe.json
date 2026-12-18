@@ -3,6 +3,11 @@
   "values": [
     "forscherfreundemod:ruby_ore",
     "forscherfreundemod:ruby_block",
-    "forscherfreundemod:ruby_glass"
+    "forscherfreundemod:ruby_glass",
+    "forscherfreundemod:ruby_stairs",
+    "forscherfreundemod:ruby_slab",
+    "forscherfreundemod:ruby_fence",
+    "forscherfreundemod:ruby_fence_gate",
+    "forscherfreundemod:ruby_door"
   ]
 }

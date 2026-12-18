@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "forscherfreundemod:block/ruby_slab"
+    },
+    "type=double": {
+      "model": "forscherfreundemod:block/ruby_block"
+    },
+    "type=top": {
+      "model": "forscherfreundemod:block/ruby_slab_top"
+    }
+  }
+}
