@@ -1,0 +1,37 @@
+Eigene Effekte bauen
+====================
+
+Jede .json-Datei in diesem Ordner ist ein eigener Effekt. Der Dateiname ist der Name:
+  superheld.json  ->  Effekt "superheld"
+
+Den Effekt könnt ihr dann in der TestMod benutzen, zum Beispiel:
+  Mod.TrankHinzufuegen("superheld_trank", "superheld", 120, "golden_tomato");
+  Mod.EssenMitEffektHinzufuegen("super_keks", 2, 0.3f, "superheld", 20);
+
+So sieht eine Datei aus:
+
+{
+  "art": "gut",
+  "farbe": "#FFC400",
+  "effekte": [
+    { "effekt": "schnelligkeit", "stufe": 2 },
+    { "effekt": "sprungkraft" },
+    "nachtsicht"
+  ]
+}
+
+- "effekte"  (Pflicht)  Liste der Effekte. Entweder nur der Name ("nachtsicht")
+                        oder mit Stufe ({ "effekt": "schnelligkeit", "stufe": 2 }).
+- "art"      (optional) "gut", "schlecht" oder "neutral". Standard: gut.
+- "farbe"    (optional) Farbe vom Trank und den Partikeln. Sonst werden die Farben gemischt.
+
+Erlaubte Effekt-Namen: schnelligkeit, langsamkeit, eile, abbaulaehmung, staerke, heilung,
+schaden, sprungkraft, uebelkeit, regeneration, resistenz, feuerresistenz, unterwasseratmung,
+unsichtbarkeit, blindheit, nachtsicht, hunger, schwaeche, gift, verdorrung, extraherzen,
+absorption, saettigung, leuchten, schweben, glueck, pech, sanfter_fall, meereskraft, delfin,
+held_des_dorfes, dunkelheit - oder die englischen Minecraft-Namen (speed, jump_boost, ...).
+
+Nicht vergessen: In lang/de_de.json den Namen eintragen:
+  "effect.forscherfreundemod.superheld": "Superheld",
+Ein eigenes Bild (textures/mob_effect/superheld.png, 18x18) ist freiwillig.
+Ohne Bild zeigt das Spiel das Bild vom ersten Effekt in der Liste.

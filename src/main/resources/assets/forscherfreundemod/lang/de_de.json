@@ -10,6 +10,25 @@
   "item.forscherfreundemod.ruby_shovel": "Ruby Shovel",
 
   "item.forscherfreundemod.tomato": "Tomato",
+  "item.forscherfreundemod.golden_tomato": "Goldene Tomate",
+
+  "effect.forscherfreundemod.superheld": "Superheld",
+  "effect.forscherfreundemod.unterwasserheld": "Unterwasserheld",
+
+  "item.minecraft.potion.effect.sprung_trank": "Sprungtrank",
+  "item.minecraft.splash_potion.effect.sprung_trank": "Wurf-Sprungtrank",
+  "item.minecraft.lingering_potion.effect.sprung_trank": "Verweil-Sprungtrank",
+  "item.minecraft.tipped_arrow.effect.sprung_trank": "Sprungpfeil",
+
+  "item.minecraft.potion.effect.superheld_trank": "Superheldentrank",
+  "item.minecraft.splash_potion.effect.superheld_trank": "Wurf-Superheldentrank",
+  "item.minecraft.lingering_potion.effect.superheld_trank": "Verweil-Superheldentrank",
+  "item.minecraft.tipped_arrow.effect.superheld_trank": "Superheldenpfeil",
+
+  "item.minecraft.potion.effect.unterwasserheld_trank": "Unterwasserheldentrank",
+  "item.minecraft.splash_potion.effect.unterwasserheld_trank": "Wurf-Unterwasserheldentrank",
+  "item.minecraft.lingering_potion.effect.unterwasserheld_trank": "Verweil-Unterwasserheldentrank",
+  "item.minecraft.tipped_arrow.effect.unterwasserheld_trank": "Unterwasserheldenpfeil",
 
   "item.forscherfreundemod.ruby_helmet": "Ruby Helmet",
   "item.forscherfreundemod.ruby_chestplate": "Ruby Chestplate",

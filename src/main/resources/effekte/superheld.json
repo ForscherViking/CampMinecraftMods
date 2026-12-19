@@ -1,0 +1,10 @@
+{
+  "art": "gut",
+  "farbe": "#FFC400",
+  "effekte": [
+    { "effekt": "schnelligkeit", "stufe": 2 },
+    { "effekt": "sprungkraft", "stufe": 2 },
+    { "effekt": "stärke" },
+    "nachtsicht"
+  ]
+}

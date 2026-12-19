@@ -28,6 +28,7 @@ public class ModModelsProvider extends FabricModelProvider {
         //Items - einfach die Zeile vom Rubin kopieren und anpassen
         itemModelGenerator.register(ModItems.GetItem("ruby"), Models.GENERATED);
         itemModelGenerator.register(ModItems.GetItem("tomato"), Models.GENERATED);
+        itemModelGenerator.register(ModItems.GetItem("golden_tomato"), Models.GENERATED);
 
         //Werkzeuge
         itemModelGenerator.register(ModItems.GetItem("ruby_axe"), Models.HANDHELD);
