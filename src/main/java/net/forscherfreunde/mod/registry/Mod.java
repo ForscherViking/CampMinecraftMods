@@ -6,6 +6,7 @@ import net.forscherfreunde.mod.ausruestung.*;
 import net.forscherfreunde.mod.registry.block.ModBlocks;
 import net.forscherfreunde.mod.registry.item.ModFoodComponents;
 import net.forscherfreunde.mod.registry.item.ModItems;
+import net.forscherfreunde.mod.registry.welt.ModWeltGenerierung;
 import net.minecraft.block.Block;
 import net.minecraft.block.Blocks;
 import net.minecraft.block.ExperienceDroppingBlock;
@@ -89,6 +90,24 @@ public class Mod {
     }
 
 //    Monster und Tiere Test
+
+
+    //Welt-Generierung Test - eure Blöcke tauchen von alleine in neuen Welten auf
+    //wo: "oberwelt", "nether", "ende", "ueberall" oder ein Biom-Name wie "desert", "forest", "jungle", "cherry_grove"
+    public static void ErzInDerWeltVerteilen(String name, String wo, int adernProChunk, int bloeckeProAder,
+                                             int minHoehe, int maxHoehe) {
+        ModWeltGenerierung.erzVerteilen(name, wo, adernProChunk, bloeckeProAder, minHoehe, maxHoehe);
+    }
+
+    //Kurze Version mit Standard-Werten: etwa so häufig wie Eisenerz, von ganz unten bis Höhe 64
+    public static void ErzInDerWeltVerteilen(String name, String wo) {
+        ModWeltGenerierung.erzVerteilen(name, wo, 10, 8, -64, 64);
+    }
+
+    //seltenheit: 1 = in jedem Chunk, 10 = ungefähr in jedem zehnten Chunk
+    public static void BlockAufDerOberflaecheVerteilen(String name, String wo, int seltenheit, int bloeckeProFundstelle) {
+        ModWeltGenerierung.oberflaecheVerteilen(name, wo, seltenheit, bloeckeProFundstelle);
+    }
 
 
     //Allgemeine Funktionen - getter
