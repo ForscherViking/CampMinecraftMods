@@ -38,6 +38,13 @@ public class TestMod implements ModInitializer {
 		Mod.ErzBlockHinzufuegen("ruby_ore", 2.0f, 6);
 		Mod.TransparentenBlockHinzufuegen("ruby_glass", 1.0f, 10);
 
+		//Test Welt-Generierung - immer UNTER die Zeile schreiben, die den Block hinzufügt!
+		//Nur neue Chunks bekommen eure Blöcke: neue Welt anlegen oder weit weg laufen.
+		//Erz:        Name, wo, Adern pro Chunk, Blöcke pro Ader, von Höhe, bis Höhe
+		Mod.ErzInDerWeltVerteilen("ruby_ore", "oberwelt", 8, 6, -64, 32);
+		//Fundstück:  Name, wo, Seltenheit (1 = jeder Chunk, 20 = jeder zwanzigste), Blöcke pro Fundstelle
+		Mod.BlockAufDerOberflaecheVerteilen("ruby_glass", "desert", 8, 4);
+
 
 
 		//TestWerkzeuge und Waffen
